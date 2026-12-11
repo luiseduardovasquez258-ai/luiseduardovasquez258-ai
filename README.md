@@ -10,6 +10,13 @@ Desarrollo aplicaciones web y de escritorio con **Python (FastAPI, SQLAlchemy), 
 
 ---
 
+## Repositorios públicos destacados
+
+- **[`fastapi-multitenant-docs-api`](https://github.com/luiseduardovasquez258-ai/fastapi-multitenant-docs-api)** — API REST multiempresa con FastAPI, SQLAlchemy, JWT, RBAC, verificación de integridad SHA-256, importación CSV validada y pruebas con `pytest`.
+- **[`meta-ads-sql-python-analytics`](https://github.com/luiseduardovasquez258-ai/meta-ads-sql-python-analytics)** — Pipeline ETL de limpieza de datos, consultas SQL en SQLite y reporte ejecutivo de KPIs (CTR, CPC, CPA, ROAS) sobre 12 meses de campañas digitales sintéticas.
+
+---
+
 ## Proyectos principales
 
 ### PROTEGER 365 *(repositorio privado — software en uso con clientes)*
