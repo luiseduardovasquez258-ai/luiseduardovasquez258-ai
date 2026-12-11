@@ -12,14 +12,14 @@ Desarrollo aplicaciones web y de escritorio con **Python (FastAPI, SQLAlchemy), 
 
 ## Repositorios públicos destacados
 
-- **[`fastapi-multitenant-docs-api`](https://github.com/luiseduardovasquez258-ai/fastapi-multitenant-docs-api)** — API REST multiempresa con FastAPI, SQLAlchemy, JWT, RBAC, verificación de integridad SHA-256, importación CSV validada y pruebas con `pytest`.
-- **[`meta-ads-sql-python-analytics`](https://github.com/luiseduardovasquez258-ai/meta-ads-sql-python-analytics)** — Pipeline ETL de limpieza de datos, consultas SQL en SQLite y reporte ejecutivo de KPIs (CTR, CPC, CPA, ROAS) sobre 12 meses de campañas digitales sintéticas.
+- **[`fastapi-multitenant-docs-api`](https://github.com/luiseduardovasquez258-ai/fastapi-multitenant-docs-api)** [![CI](https://github.com/luiseduardovasquez258-ai/fastapi-multitenant-docs-api/actions/workflows/ci.yml/badge.svg)](https://github.com/luiseduardovasquez258-ai/fastapi-multitenant-docs-api/actions/workflows/ci.yml) — API REST multiempresa con FastAPI, SQLAlchemy, JWT, RBAC, verificación de integridad SHA-256, importación CSV validada y pruebas con `pytest`.
+- **[`meta-ads-sql-python-analytics`](https://github.com/luiseduardovasquez258-ai/meta-ads-sql-python-analytics)** [![CI](https://github.com/luiseduardovasquez258-ai/meta-ads-sql-python-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/luiseduardovasquez258-ai/meta-ads-sql-python-analytics/actions/workflows/ci.yml) — Pipeline ETL de limpieza de datos, consultas SQL en SQLite y reporte ejecutivo de KPIs (CTR, CPC, CPA, ROAS) sobre 12 meses de campañas digitales sintéticas.
 
 ---
 
 ## Proyectos principales
 
-### PROTEGER 365 *(repositorio privado — software en uso con clientes)*
+### PROTEGER 365 *(sep. 2025 – actualidad · repositorio privado en uso con clientes)*
 Plataforma multiempresa para gestión documental, Seguridad y Salud en el Trabajo (SST), capacitaciones y encuestas.
 - **Stack:** Python, FastAPI, SQLAlchemy, Alembic, React, TypeScript, SQLite / PostgreSQL.
 - **Funcionalidades clave:**
