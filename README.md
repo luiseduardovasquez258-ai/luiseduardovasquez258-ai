@@ -1,0 +1,50 @@
+# Luis Eduardo Vásquez Quilca
+
+**Tecnólogo Superior en Big Data | Desarrollo de Software Full-Stack y Análisis de Datos** — Cuenca, Ecuador
+
+Desarrollo aplicaciones web y de escritorio con **Python (FastAPI, SQLAlchemy), React, TypeScript y bases de datos SQL/PostgreSQL**, además de análisis de datos operativos y comerciales, automatización de reportes y gestión documental para auditorías con enfoque en seguridad de la información.
+
+- LinkedIn: [linkedin.com/in/luis-eduardo-vásquez-quilca-755a8b31a](https://www.linkedin.com/in/luis-eduardo-v%C3%A1squez-quilca-755a8b31a)
+- Correo: `luizeduvaz73@gmail.com`
+- Credencial verificable: [Especialización en Ciberseguridad — Universidad de los Andes / Coursera](https://coursera.org/verify/specialization/RHQJPT5ST323)
+
+---
+
+## Proyectos principales
+
+### PROTEGER 365 *(repositorio privado — software en uso con clientes)*
+Plataforma multiempresa para gestión documental, Seguridad y Salud en el Trabajo (SST), capacitaciones y encuestas.
+- **Stack:** Python, FastAPI, SQLAlchemy, Alembic, React, TypeScript, SQLite / PostgreSQL.
+- **Funcionalidades clave:**
+  - Separación de datos por cliente y control de accesos basado en roles (RBAC).
+  - Encuestas con códigos QR (identificadas y anónimas) y gestión de capacitaciones con certificados con código de verificación.
+  - Validación de importaciones masivas desde Excel/CSV, lectura OCR local y exportación de reportes en PDF y Excel.
+  - Integridad documental con huellas SHA-256, control de versiones de archivos, respaldos cifrados con recuperación verificada, empaquetado local para Windows (PyInstaller) y pruebas automatizadas (`pytest` y `Vitest`).
+
+*(El código fuente de este repositorio permanece privado por confidencialidad de los clientes).*
+
+### Voces PROTEGER Studio *(herramienta interna de escritorio)*
+Utilidad de escritorio desarrollada en **PowerShell y XAML** con integración API de voz para generar audios de capacitación por empresa.
+
+### Sistema contable administrativo y facturación electrónica SRI *(prototipo independiente en pausa)*
+Diseño de sistema multiempresa en **Python, FastAPI, SQLAlchemy, PostgreSQL y Jinja2** con autenticación JWT, contraseñas cifradas con `bcrypt`, permisos por módulo, paginación y avance inicial de integración XML/SOAP/RIDE para el SRI.
+
+---
+
+## Stack técnico
+
+| Área | Tecnologías y herramientas |
+| :--- | :--- |
+| **Backend y APIs** | Python, FastAPI, Uvicorn, SQLAlchemy, Alembic, APIs REST, JWT, bcrypt, PyInstaller |
+| **Frontend** | React, TypeScript, JavaScript, HTML5, CSS3, Jinja2 |
+| **Datos y BI** | SQL, PostgreSQL, SQLite, pgAdmin, Power BI, Excel avanzado, Power Query |
+| **Seguridad, pruebas y entorno** | Git, GitHub, pytest, Vitest, control de accesos (RBAC), verificación SHA-256, respaldos cifrados, Windows 10/11, macOS |
+
+---
+
+## Formación académica y certificaciones
+
+- **Tecnólogo Superior en Big Data** *(2023 – 2025)* — Instituto Superior Tecnológico del Azuay (Condición de Superior Universitario), Cuenca. Título de tercer nivel en TIC. Registro SENESCYT/SNIESE: `3010-2025-3268888`.
+- **Especialización en Ciberseguridad (3 cursos)** *(dic. 2025)* — Universidad de los Andes / Coursera ([verificar credencial](https://coursera.org/verify/specialization/RHQJPT5ST323)).
+- **Google Cloud Career Launchpad LatAm (Beca IA y Ciberseguridad)** *(nov. 2026 – en curso)* — Google Skills (IA Generativa aplicada a datos, Agentes de IA con ADK y Ciberseguridad en la Nube).
+- **Curso Python 4 A.I.** *(jul. 2024)* — Saturdays.AI.
