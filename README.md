@@ -6,7 +6,7 @@ Desarrollo aplicaciones web y de escritorio con **Python (FastAPI, SQLAlchemy), 
 
 - LinkedIn: [linkedin.com/in/luis-eduardo-vásquez-quilca-755a8b31a](https://www.linkedin.com/in/luis-eduardo-v%C3%A1squez-quilca-755a8b31a)
 - Correo: `luizeduvaz73@gmail.com`
-- Credencial verificable: [Especialización en Ciberseguridad — Universidad de los Andes / Coursera](https://coursera.org/verify/specialization/RHQJPT5ST323)
+- Credenciales verificables: [Especialización en Ciberseguridad — Uniandes / Coursera](https://coursera.org/verify/specialization/RHQJPT5ST323) · [Google Cloud Skills](https://www.skills.google/public_profiles/e1d0f83a-6413-4e09-ac7d-72176b5a5c95)
 
 ---
 
@@ -44,8 +44,8 @@ Diseño de sistema multiempresa en **Python, FastAPI, SQLAlchemy, PostgreSQL y J
 | :--- | :--- |
 | **Backend y APIs** | Python, FastAPI, Uvicorn, SQLAlchemy, Alembic, APIs REST, JWT, bcrypt, PyInstaller |
 | **Frontend** | React, TypeScript, JavaScript, HTML5, CSS3, Jinja2 |
-| **Datos y BI** | SQL, PostgreSQL, SQLite, pgAdmin, Power BI, Excel avanzado, Power Query |
-| **Seguridad, pruebas y entorno** | Git, GitHub, pytest, Vitest, control de accesos (RBAC), verificación SHA-256, respaldos cifrados, Windows 10/11, macOS |
+| **Datos y BI** | SQL, PostgreSQL, MySQL, SQLite, BigQuery (BigQuery ML), pgAdmin, Power BI, Excel avanzado, Power Query |
+| **Cloud, IA y seguridad** | Google Cloud (IA Generativa / RAG), Git, GitHub, GitHub Actions, pytest, Vitest, RBAC, SHA-256, respaldos cifrados, Windows 10/11, macOS |
 
 ---
 
@@ -53,5 +53,8 @@ Diseño de sistema multiempresa en **Python, FastAPI, SQLAlchemy, PostgreSQL y J
 
 - **Tecnólogo Superior en Big Data** *(2023 – 2025)* — Instituto Superior Tecnológico del Azuay (Condición de Superior Universitario), Cuenca. Título de tercer nivel en TIC. Registro SENESCYT/SNIESE: `3010-2025-3268888`.
 - **Especialización en Ciberseguridad (3 cursos)** *(dic. 2025)* — Universidad de los Andes / Coursera ([verificar credencial](https://coursera.org/verify/specialization/RHQJPT5ST323)).
-- **Google Cloud Career Launchpad LatAm (Beca IA y Ciberseguridad)** *(nov. 2026 – en curso)* — Google Skills (IA Generativa aplicada a datos, Agentes de IA con ADK y Ciberseguridad en la Nube).
+- **Google Cloud Skills — 2 insignias completadas** *(dic. 2026)* ([ver perfil público](https://www.skills.google/public_profiles/e1d0f83a-6413-4e09-ac7d-72176b5a5c95)):
+  - *Crea apps basadas en IA generativa en Google Cloud* (LLM, RAG, AlloyDB, Agent Studio) — [insignia verificable](https://www.skills.google/public_profiles/e1d0f83a-6413-4e09-ac7d-72176b5a5c95/badges/30278013).
+  - *Cómo utilizar el aprendizaje automático de BigQuery para ejecutar inferencias* — [insignia verificable](https://www.skills.google/public_profiles/e1d0f83a-6413-4e09-ac7d-72176b5a5c95/badges/30277549).
+  - *(Rutas activas en progreso dentro de Google Cloud Career Launchpad LatAm: IA generativa en flujos de datos y modernización de aplicaciones con IA generativa)*.
 - **Curso Python 4 A.I.** *(jul. 2024)* — Saturdays.AI.
