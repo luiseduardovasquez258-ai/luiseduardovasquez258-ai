@@ -56,5 +56,7 @@ Diseño de sistema multiempresa en **Python, FastAPI, SQLAlchemy, PostgreSQL y J
 - **Google Cloud Skills — 2 insignias completadas** *(dic. 2026)* ([ver perfil público](https://www.skills.google/public_profiles/e1d0f83a-6413-4e09-ac7d-72176b5a5c95)):
   - *Crea apps basadas en IA generativa en Google Cloud* (LLM, RAG, AlloyDB, Agent Studio) — [insignia verificable](https://www.skills.google/public_profiles/e1d0f83a-6413-4e09-ac7d-72176b5a5c95/badges/30278013).
   - *Cómo utilizar el aprendizaje automático de BigQuery para ejecutar inferencias* — [insignia verificable](https://www.skills.google/public_profiles/e1d0f83a-6413-4e09-ac7d-72176b5a5c95/badges/30277549).
-  - *(Rutas activas en progreso dentro de Google Cloud Career Launchpad LatAm: IA generativa en flujos de datos y modernización de aplicaciones con IA generativa)*.
+- **Google Cloud Career Launchpad LatAm — Rutas y cursos en progreso** *(en curso)*:
+  - *Compila y moderniza aplicaciones con la IA generativa* (Google Cloud Skills).
+  - *Integra la IA generativa en tu flujo de trabajo de datos* — Gemini en BigQuery (Google Cloud Skills).
 - **Curso Python 4 A.I.** *(jul. 2024)* — Saturdays.AI.
